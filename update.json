@@ -1,0 +1,7 @@
+{
+  "versionCode": 200,
+  "versionName": "BGbox2.0-v200",
+  "apkName": "BGbox2.0_v200.apk",
+  "log": "新增自动更新：设置页检测更新 + 启动自动检测新版本\n支持四地址兜底下载，取最新版本防CDN缓存旧包",
+  "apkSize": "56 MB"
+}
