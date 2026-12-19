@@ -1,7 +1,7 @@
 {
-  "versionCode": 2962,
-  "versionName": "BGbox2.1-v2962",
-  "apkName": "BGbox2.1_v2962.apk",
-  "log": "BGbox2.1：弹幕提示美化（紫色卡片+金色祝福），祝福语停留更久；提示文案精简；去掉起播诊断浮层。",
+  "versionCode": 2966,
+  "versionName": "BGbox2.1-v2966",
+  "apkName": "BGbox2.1_v2966.apk",
+  "log": "BGbox2.1：搜索页/设置页图标细化为线性 SVG（热门=火焰+HOT，历史=回转时钟+HISTORY，媒体库/数据源/系统分组图标），关灯背景切换 D3 深暗融合档。",
   "apkSize": "56 MB"
 }
